@@ -70,3 +70,30 @@
     #no { background-color: #f8f9fa; color: #333; }
     button:hover { transform: scale(1.1); }
 </style>
+<script>
+    const yesBtn = document.getElementById('yes');
+    const noBtn = document.getElementById('no');
+    const mainText = document.getElementById('main-text');
+    const displayGif = document.getElementById('display-gif');
+
+    const responses = [
+        { text: "पक्का? एक बार फिर सोच लो! 🥺", gif: "https://media.giphy.com/media/v1.Y2lkPTs2/v1.Y2lkPTs2/v1.Y2lkPTs2/10792710695014448515/giphy.gif" },
+        { text: "प्लीज मान जाओ ना! ❤️", gif: "https://media.giphy.com/media/v1.Y2lkPTs2/v1.Y2lkPTs2/v1.Y2lkPTs2/10792710695014448515/giphy.gif" },
+        { text: "क्या आप सच में 'नहीं' कह सकते हैं? 😭", gif: "https://media.giphy.com/media/v1.Y2lkPTs2/v1.Y2lkPTs2/v1.Y2lkPTs2/10792710695014448515/giphy.gif" },
+        { text: "अब तो हाँ कह दो! 🌹", gif: "https://media.giphy.com/media/v1.Y2lkPTs2/v1.Y2lkPTs2/v1.Y2lkPTs2/10792710695014448515/giphy.gif" }
+    ];
+
+    let currentResponse = 0;
+
+    noBtn.addEventListener('click', () => {
+        mainText.innerText = responses[currentResponse].text;
+        displayGif.src = responses[currentResponse].gif;
+        currentResponse = (currentResponse + 1) % responses.length;
+    });
+
+    yesBtn.addEventListener('click', () => {
+        mainText.innerText = "ये हुई ना बात! आई लव यू टू! ❤️";
+        displayGif.src = "https://media.giphy.com/media/v1.Y2lkPTs2/v1.Y2lkPTs2/v1.Y2lkPTs2/10792710695014448515/giphy.gif";
+        document.getElementById('buttons').style.display = 'none';
+    });
+</script>
