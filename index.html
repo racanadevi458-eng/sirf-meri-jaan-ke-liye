@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>मेरे दिल की बात ❤️</title>
+</head>
+<body>
+    <div id="card">
+        <h1 id="main-text">क्या तुम मेरा 'I Love You' एक्सेप्ट करोगी? ❤️</h1>
+        <div class="gif-container">
+            <img id="display-gif" src="https://media.giphy.com/media/v1.Y2lkPTs2/v1.Y2lkPTs2/v1.Y2lkPTs2/10792710695014448515/giphy.gif" alt="cute gif">
+        </div>
+        <div id="buttons">
+            <button id="yes">हाँ, बिल्कुल! ❤️</button>
+            <button id="no">नहीं 🥺</button>
+        </div>
+    </div>
+</body>
+</html>
+<style>
+    body {
+        background: linear-gradient(45deg, #ff9a9e, #fecfef);
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+        overflow: hidden;
+        text-align: center;
+    }
+    #card {
+        background: rgba(255, 255, 255, 0.9);
+        padding: 40px;
+        border-radius: 30px;
+        box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+        position: relative;
+        z-index: 10;
+        max-width: 500px;
+        transition: all 0.5s ease;
+    }
+    h1 { color: #d63384; font-size: 2.5rem; margin-bottom: 20px; }
+    .gif-container {
+        height: 200px;
+        margin-bottom: 20px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .gif-container img {
+        max-height: 100%;
+        border-radius: 15px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    #buttons {
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+    }
+    button {
+        padding: 15px 30px;
+        font-size: 1.2rem;
+        border: none;
+        border-radius: 50px;
+        cursor: pointer;
+        transition: transform 0.2s;
+    }
+    #yes { background-color: #ff4d6d; color: white; font-weight: bold; }
+    #no { background-color: #f8f9fa; color: #333; }
+    button:hover { transform: scale(1.1); }
+</style>
